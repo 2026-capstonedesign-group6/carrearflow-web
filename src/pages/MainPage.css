@@ -1,0 +1,168 @@
+/* ===================================================
+   MainPage.css - 메인 랜딩 페이지 스타일
+   =================================================== */
+
+.main-page {
+  min-height: 100vh;
+}
+
+/* ===== 히어로 ===== */
+.hero {
+  padding: 60px 0;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 520px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-bottom: 16px;
+  color: var(--color-text);
+}
+
+.hero-title--accent {
+  color: #4f46e5;
+}
+
+.hero-desc {
+  font-size: 15px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.hero-cta {
+  font-size: 15px;
+  padding: 12px 24px;
+}
+
+/* 히어로 이미지 */
+.hero-image {
+  flex: 1;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image-placeholder {
+  width: 320px;
+  height: 220px;
+  background: var(--color-bg-muted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  /* 실제 이미지로 교체 시 이 div 제거하고 <img> 태그 사용 */
+}
+
+/* ===== 특징 섹션 ===== */
+.features {
+  padding: 60px 0;
+  background: var(--color-bg);
+}
+
+.features-title {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.features-desc {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.feature-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  background: var(--color-bg);
+}
+
+.feature-icon {
+  font-size: 24px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.feature-title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.feature-desc {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* ===== CTA 섹션 ===== */
+.cta {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  padding: 60px 0;
+  text-align: center;
+  color: #fff;
+}
+
+.cta-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.cta-desc {
+  font-size: 14px;
+  opacity: 0.85;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.cta-btn {
+  background: #fff;
+  color: #4f46e5;
+  font-weight: 600;
+  padding: 12px 28px;
+  font-size: 15px;
+  border: none;
+}
+.cta-btn:hover {
+  opacity: 0.9;
+}

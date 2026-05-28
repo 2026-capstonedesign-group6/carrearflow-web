@@ -1,0 +1,55 @@
+/* ===================================================
+   Step4Question.css - 문항 입력 페이지 스타일
+   =================================================== */
+
+.step4-add-btn {
+  margin-bottom: 1.2rem;
+}
+
+.step4-questions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 1rem;
+}
+
+/* 문항 블록 */
+.step4-question-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 문항 번호 + 휴지통 */
+.step4-question-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.step4-question-number {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* 휴지통 버튼 */
+.step4-trash-btn {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.step4-trash-btn:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
+
+.step4-question-textarea {
+  min-height: 80px;
+}

@@ -1,0 +1,146 @@
+/* ===================================================
+   CarreFlow - 전역 스타일
+   색상, 폰트, 공통 컴포넌트 스타일을 여기서 관리합니다.
+   =================================================== */
+
+/* ---------- CSS 변수 (디자인 토큰) ----------
+   색상이나 폰트를 바꾸고 싶다면 여기서 수정하세요. */
+:root {
+  /* 색상 */
+  --color-primary: #1a1a1a;       /* 주요 텍스트, 다크 버튼 */
+  --color-accent: #4f46e5;        /* 체크박스, 포커스 링 등 강조색 */
+  --color-danger: #dc2626;        /* 오류 메시지, 경고 테두리 */
+  --color-border: #d1d5db;        /* 일반 테두리 */
+  --color-border-focus: #6b7280;  /* 포커스 테두리 */
+  --color-bg: #ffffff;            /* 페이지 배경 */
+  --color-bg-muted: #f9fafb;      /* 연한 배경 */
+  --color-text: #111827;          /* 기본 텍스트 */
+  --color-text-muted: #6b7280;    /* 보조 텍스트, placeholder */
+  --color-tab-active-bg: #ffffff; /* 활성 탭 배경 */
+  --color-tab-border: #e5e7eb;    /* 탭 바 하단 구분선 */
+
+  /* 폰트 */
+  --font-sans: 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+
+  /* 간격 */
+  --spacing-page-x: 2rem;   /* 페이지 좌우 패딩 */
+  --spacing-section: 1.5rem; /* 섹션 간 간격 */
+
+  /* 테두리 반경 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* 최대 너비 */
+  --max-width: 1200px;
+}
+
+/* ---------- 리셋 & 기본 ---------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ---------- 공통 버튼 ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background 0.15s, opacity 0.15s;
+}
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* 다크 (다음, 완료) */
+.btn-dark {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+.btn-dark:hover { opacity: 0.85; }
+
+/* 아웃라인 (로그인, 이전) */
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-border);
+}
+.btn-outline:hover { background: var(--color-bg-muted); }
+
+/* 기본 (파일선택, 문항추가 등) */
+.btn-default {
+  background: var(--color-bg);
+  color: var(--color-primary);
+  border-color: var(--color-border);
+}
+.btn-default:hover { background: var(--color-bg-muted); }
+
+/* 삭제 버튼 */
+.btn-delete {
+  background: var(--color-primary);
+  color: #fff;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+/* ---------- 공통 입력 ---------- */
+.input, .textarea {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.input:focus, .textarea:focus {
+  border-color: var(--color-border-focus);
+}
+.input::placeholder, .textarea::placeholder {
+  color: var(--color-text-muted);
+}
+.textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ---------- 오류 박스 ---------- */
+.error-box {
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  color: var(--color-danger);
+  font-size: 14px;
+}
+
+/* ---------- 페이지 레이아웃 ---------- */
+.page-layout {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-page-x);
+}
+
+/* ---------- 이전/다음 네비게이션 ---------- */
+.step-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 2rem;
+}

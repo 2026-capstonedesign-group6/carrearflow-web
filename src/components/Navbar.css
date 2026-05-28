@@ -1,0 +1,44 @@
+/* ===================================================
+   Navbar.css - 네비게이션 바 스타일
+   =================================================== */
+
+.navbar {
+  border-bottom: 1px solid var(--color-tab-border);
+  background: var(--color-bg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+/* 로고 */
+.navbar-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+/* 우측 메뉴 묶음 */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* 텍스트 링크 */
+.navbar-link {
+  font-size: 14px;
+  color: var(--color-text);
+  text-decoration: none;
+}
+.navbar-link:hover {
+  text-decoration: underline;
+}

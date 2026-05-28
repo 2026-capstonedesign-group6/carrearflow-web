@@ -1,0 +1,29 @@
+/* ===================================================
+   StepTabs.css - 상단 탭 바 스타일
+   =================================================== */
+
+.step-tabs {
+  border-bottom: 1px solid var(--color-tab-border);
+  margin-bottom: 1.5rem;
+}
+
+.step-tabs-inner {
+  display: flex;
+  gap: 0;
+}
+
+.step-tab {
+  padding: 10px 16px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  cursor: default;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+/* 활성 탭 */
+.step-tab--active {
+  color: var(--color-text);
+  font-weight: 600;
+  border-bottom: 2px solid var(--color-primary);
+}

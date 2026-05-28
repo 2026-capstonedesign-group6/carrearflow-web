@@ -1,0 +1,40 @@
+/* ===================================================
+   Step2Group.css - 유사 항목 묶기 결과 페이지 스타일
+   =================================================== */
+
+.step2-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 1rem;
+}
+
+.step2-group {
+  border: 1px solid var(--color-border);
+  margin-top: -1px;
+}
+.step2-group:first-child { border-radius: var(--radius-md) var(--radius-md) 0 0; }
+.step2-group:last-child  { border-radius: 0 0 var(--radius-md) var(--radius-md); }
+
+/* 그룹 헤더 - 파란 배경 없이 일반 텍스트 */
+.step2-group-header {
+  border-bottom: 1px solid var(--color-border);
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+.step2-group-list {
+  list-style: disc;
+  padding: 12px 14px 12px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.step2-group-item {
+  font-size: 14px;
+  color: var(--color-text);
+}

@@ -1,0 +1,140 @@
+/* ===================================================
+   Step5Recommend.css - 추천 페이지 스타일
+   =================================================== */
+
+/* 키워드 섹션 */
+.step5-keyword-section {
+  margin-bottom: 2rem;
+}
+
+/* 선택된 키워드 태그 */
+.step5-selected-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.step5-tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  border: 1px solid var(--color-border);
+}
+
+.step5-tag--selected {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+/* 소제목 */
+.step5-subsection-label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 1rem;
+}
+
+/* 키워드 버튼 그리드 */
+.step5-keyword-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.step5-keyword-btn {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.step5-keyword-btn:hover {
+  background: var(--color-bg-muted);
+}
+.step5-keyword-btn--active {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+/* 커스텀 키워드 입력 */
+.step5-custom-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.step5-custom-input {
+  flex: 1;
+}
+
+/* 추천 섹션 */
+.step5-recommend-section {
+  margin-bottom: 1rem;
+}
+
+.step5-generate-btn {
+  margin-bottom: 1.5rem;
+}
+
+.step5-question-block {
+  margin-bottom: 1.5rem;
+}
+
+.step5-question-label {
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.step5-question-hint {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+.step5-items {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.step5-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+}
+.step5-item:last-child { border-bottom: none; }
+.step5-item:hover { background: var(--color-bg-muted); }
+
+.step5-item-label {
+  font-size: 14px;
+  flex: 1;
+}
+
+.step5-item-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.step5-checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.step5-score {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  min-width: 36px;
+  text-align: right;
+}

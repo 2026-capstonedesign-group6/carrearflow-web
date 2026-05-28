@@ -1,0 +1,147 @@
+/* ===================================================
+   UserProfilePage.css - 사용자 정보 입력 페이지 스타일
+   =================================================== */
+
+.profile-page {
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+}
+
+/* 탭 */
+.profile-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 1.5rem;
+}
+
+.profile-tab {
+  padding: 10px 20px;
+  font-size: 14px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.profile-tab--active {
+  color: var(--color-text);
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-primary);
+}
+
+/* 섹션 */
+.profile-section {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.profile-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.profile-section-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.profile-section-desc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-bottom: 12px;
+}
+
+.profile-add-btn {
+  font-size: 13px;
+  padding: 4px 10px;
+}
+
+/* 행 */
+.profile-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+/* 그리드 */
+.profile-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px; }
+.profile-grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; flex: 1; }
+.profile-grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px; flex: 1; }
+.profile-grid-5 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px; flex: 1; }
+
+/* 필드 */
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-field label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+/* 휴지통 버튼 */
+.profile-trash-btn {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-bottom: 0;
+}
+.profile-trash-btn:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
+
+/* 사용자 경험 탭 */
+.profile-experience-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.profile-exp-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+}
+
+.profile-exp-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: flex-end;
+}
+
+.profile-loading {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  padding: 1rem 0;
+}
+
+.profile-empty {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  text-align: center;
+  padding: 2rem 0;
+}

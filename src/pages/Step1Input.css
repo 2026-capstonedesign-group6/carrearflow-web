@@ -1,0 +1,70 @@
+/* ===================================================
+   Step1Input.css - 자료 입력 페이지 스타일
+   =================================================== */
+
+.step1-textarea {
+  min-height: 160px;
+  margin-bottom: 1.5rem;
+}
+
+/* 이미지 첨부 섹션 */
+.step1-image-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.step1-image-label {
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.step1-image-hint {
+  font-weight: 400;
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+/* 이미지 그리드 */
+.step1-image-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* 빈 플레이스홀더 */
+.step1-image-placeholder {
+  width: 120px;
+  height: 120px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-muted);
+}
+.step1-image-icon { font-size: 28px; opacity: 0.3; }
+
+/* 이미지 아이템 */
+.step1-image-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.step1-image-thumb {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.step1-image-count {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
